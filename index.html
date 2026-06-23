@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ogazi Flip & Win</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{
+font-family:Arial,sans-serif;
+text-align:center;
+padding-top:50px;
+}
+button{
+padding:15px 30px;
+font-size:20px;
+}
+#result{
+margin-top:20px;
+font-size:28px;
+font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<h1>Ogazi Flip & Win</h1>
+
+<button onclick="flipCoin()">Flip Coin</button>
+
+<div id="result"></div>
+
+<script>
+function flipCoin() {
+  const result = Math.random() > 0.5 ? "HEADS" : "TAILS";
+  document.getElementById("result").innerText = result;
+}
+</script>
+
+</body>
+</html>
